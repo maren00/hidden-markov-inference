@@ -176,7 +176,7 @@ Python, NumPy, pgmpy, Matplotlib, pytest, Jupyter.
 
 ## Acknowledgements
 
-Built in a team of two. The factor-graph construction, the parameter estimation and the outlines of the message-passing classes derive from supplied template code, and the two problems from a Viterbi exercise by Princeton University.
+Built in a team of two. The factor-graph construction, the parameter estimation and the outlines of the message-passing classes derive from supplied template code, and the two applications are adapted from a public Viterbi problem by Princeton.
 
 ## References
 
