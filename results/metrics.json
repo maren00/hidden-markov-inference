@@ -1,0 +1,171 @@
+{
+  "data": "synthetic, see hmmfg/robot.py and hmmfg/typos.py",
+  "python": "3.12.10",
+  "robot": {
+    "train_walks": 200,
+    "test_walks": 200,
+    "steps": 200,
+    "methods": {
+      "color only": {
+        "accuracy": 0.290925,
+        "std_over_walks": 0.06332273979385289,
+        "impossible_moves": 0.47434673366834174
+      },
+      "filtering": {
+        "accuracy": 0.71195,
+        "std_over_walks": 0.06208218343454102,
+        "impossible_moves": 0.12017587939698493
+      },
+      "smoothing": {
+        "accuracy": 0.80375,
+        "std_over_walks": 0.05190074662276064,
+        "impossible_moves": 0.016909547738693468
+      },
+      "viterbi": {
+        "accuracy": 0.79095,
+        "std_over_walks": 0.05991116340048822,
+        "impossible_moves": 0.0
+      }
+    },
+    "max_difference_pgmpy_vs_numpy": 6.252776074688882e-13
+  },
+  "typos": {
+    "train_characters": 144578,
+    "test_characters": 19999,
+    "test_letters": 16671,
+    "test_words_in_train_vocabulary": 0.8298507462686567,
+    "rates": {
+      "0.05": {
+        "before": {
+          "mean": 0.05057884949913023,
+          "std": 0.0017526946067062234
+        },
+        "after": {
+          "mean": 0.03479095435186852,
+          "std": 0.0018039256146680593
+        },
+        "letter_only": {
+          "mean": 0.05087877151940495,
+          "std": 0.001692963502569085
+        },
+        "typos_fixed": {
+          "mean": 0.40306419989375264,
+          "std": 0.021050785941677547
+        },
+        "correct_letters_broken": {
+          "mean": 0.004839534963219743,
+          "std": 0.00059851996822174
+        },
+        "impossible_words": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "0.10": {
+        "before": {
+          "mean": 0.1026693059804451,
+          "std": 0.0009743358168914627
+        },
+        "after": {
+          "mean": 0.06765041089316777,
+          "std": 0.001603009548846557
+        },
+        "letter_only": {
+          "mean": 0.10070181752744287,
+          "std": 0.0012561828432807575
+        },
+        "typos_fixed": {
+          "mean": 0.42822227592022977,
+          "std": 0.010071338292306933
+        },
+        "correct_letters_broken": {
+          "mean": 0.009973778387271306,
+          "std": 0.0008770819145222687
+        },
+        "impossible_words": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "0.15": {
+        "before": {
+          "mean": 0.15257633015415992,
+          "std": 0.0011702955693846523
+        },
+        "after": {
+          "mean": 0.10002999220202749,
+          "std": 0.0022191311148263447
+        },
+        "letter_only": {
+          "mean": 0.146949793053806,
+          "std": 0.0011578077731576803
+        },
+        "typos_fixed": {
+          "mean": 0.43527093438763564,
+          "std": 0.009570811038801946
+        },
+        "correct_letters_broken": {
+          "mean": 0.016351096621923196,
+          "std": 0.0007609311776832843
+        },
+        "impossible_words": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "0.20": {
+        "before": {
+          "mean": 0.20214744166516704,
+          "std": 0.0007168073539098883
+        },
+        "after": {
+          "mean": 0.13561274068742127,
+          "std": 0.002542489754327042
+        },
+        "letter_only": {
+          "mean": 0.19189010857177133,
+          "std": 0.0009986997966896956
+        },
+        "typos_fixed": {
+          "mean": 0.432245096823768,
+          "std": 0.008406473318910493
+        },
+        "correct_letters_broken": {
+          "mean": 0.026119326632246316,
+          "std": 0.0017840479563361253
+        },
+        "impossible_words": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      },
+      "0.30": {
+        "before": {
+          "mean": 0.2998140483474297,
+          "std": 0.003682553904231233
+        },
+        "after": {
+          "mean": 0.1931857716993582,
+          "std": 0.0027266458344856067
+        },
+        "letter_only": {
+          "mean": 0.27597624617599426,
+          "std": 0.0025433387319297018
+        },
+        "typos_fixed": {
+          "mean": 0.4564447454929207,
+          "std": 0.0051882449790589796
+        },
+        "correct_letters_broken": {
+          "mean": 0.043140462827555195,
+          "std": 0.0009706824692238052
+        },
+        "impossible_words": {
+          "mean": 0.0,
+          "std": 0.0
+        }
+      }
+    },
+    "max_difference_pgmpy_vs_numpy": 1.4210854715202004e-14
+  }
+}

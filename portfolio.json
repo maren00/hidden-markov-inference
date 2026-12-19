@@ -1,0 +1,17 @@
+{
+  "title": "Hidden Markov Inference",
+  "slug": "hidden-markov-inference",
+  "tagline": "Belief propagation on factor graphs for robot localisation and dictionary-free typo correction",
+  "category": "Machine Learning",
+  "tags": ["hidden Markov models", "belief propagation", "factor graphs", "Viterbi", "probabilistic graphical models", "Bayesian inference"],
+  "tech": ["Python", "NumPy", "pgmpy", "Matplotlib", "pytest", "Jupyter"],
+  "highlights": [
+    "Filtering, prediction, smoothing and MAP queries by message passing, tested against brute-force enumeration",
+    "Smoothing locates a simulated robot correctly in 80.4% of steps, against 29.1% from the current sensor reading alone",
+    "Simulated typos reduced from 10.3% to 6.8% of letters without a word list"
+  ],
+  "hero_image": "assets/robot_belief.png",
+  "year": 2024,
+  "team_size": 2,
+  "featured": false
+}
